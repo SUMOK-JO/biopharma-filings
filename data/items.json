@@ -1,5 +1,15 @@
 [
   {
+    "id": "DART:20261217900104",
+    "source": "DART",
+    "date": "2026-12-17",
+    "company": "HK이노엔",
+    "title": "투자판단관련주요경영사항 (케이캡(tegoprazan) 유럽 기술수출 계약 체결)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104",
+    "category": "기술수출",
+    "collected_at": "2026-12-21T01:17:41+00:00"
+  },
+  {
     "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
     "source": "FDA",
     "date": "2026-12-15",
@@ -10,6 +20,16 @@
     "collected_at": "2026-12-21T01:07:38+00:00"
   },
   {
+    "id": "DART:20261215900089",
+    "source": "DART",
+    "date": "2026-12-15",
+    "company": "HK이노엔",
+    "title": "투자판단관련주요경영사항 (케이캡(tegoprazan) 일본 공동개발 및 기술수출 계약 체결)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900089",
+    "category": "기술수출",
+    "collected_at": "2026-12-21T01:17:41+00:00"
+  },
+  {
     "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
     "source": "FDA",
     "date": "2026-12-11",
@@ -18,6 +38,46 @@
     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
     "category": "approves",
     "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "DART:20261211900004",
+    "source": "DART",
+    "date": "2026-12-11",
+    "company": "페니트리움바이오",
+    "title": "투자판단관련주요경영사항 (항암 신약 후보물질인 페니트리움 관련 기술도입 계약 체결)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900004",
+    "category": "기술도입",
+    "collected_at": "2026-12-21T01:17:41+00:00"
+  },
+  {
+    "id": "DART:20261210901014",
+    "source": "DART",
+    "date": "2026-12-10",
+    "company": "온코크로스",
+    "title": "투자판단관련주요경영사항 (에이프릴바이오 및 오믹스에이아이와 이중표적 ADC 후보물질 공동연구개발 계약 체결)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210901014",
+    "category": "공동연구개발",
+    "collected_at": "2026-12-21T01:17:41+00:00"
+  },
+  {
+    "id": "DART:20261209900388",
+    "source": "DART",
+    "date": "2026-12-09",
+    "company": "디앤디파마텍",
+    "title": "투자판단관련주요경영사항 (경구용 비만치료제 기술이전 계약 해지청구권 행사 통지)",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900388",
+    "category": "기술이전",
+    "collected_at": "2026-12-21T01:17:41+00:00"
+  },
+  {
+    "id": "DART:20261124900836",
+    "source": "DART",
+    "date": "2026-11-24",
+    "company": "앱튼",
+    "title": "[기재정정]투자판단관련주요경영사항 (독점적 라이선스 취득(기술도입 계약))",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900836",
+    "category": "기술도입",
+    "collected_at": "2026-12-21T01:17:41+00:00"
   },
   {
     "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
