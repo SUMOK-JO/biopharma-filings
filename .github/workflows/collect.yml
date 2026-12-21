@@ -3,6 +3,11 @@ name: Collect primary sources
 on:
   # 4단계(자동화)에서 일정 실행을 추가한다. 지금은 수동 실행만 한다.
   workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: "며칠 전까지 수집할지 (기본 3)"
+        required: false
+        default: "3"
 
 permissions:
   contents: write
@@ -29,6 +34,7 @@ jobs:
         env:
           DART_API_KEY: ${{ secrets.DART_API_KEY }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          LOOKBACK_DAYS: ${{ inputs.lookback_days || '3' }}
         run: python collect.py
 
       - name: Commit collected data

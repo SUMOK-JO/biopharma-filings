@@ -20,7 +20,8 @@ DART_API_KEY = os.getenv("DART_API_KEY")
 SEC_USER_AGENT = os.getenv("SEC_USER_AGENT")
 
 STORE_PATH = os.path.join("data", "items.json")
-LOOKBACK_DAYS = 3
+# 기본 3일. 첫 수집이나 검증할 때는 환경변수로 기간을 늘릴 수 있다.
+LOOKBACK_DAYS = int(os.getenv("LOOKBACK_DAYS", "3"))
 REQUEST_TIMEOUT = 15
 
 DART_LIST_URL = "https://opendart.fss.or.kr/api/list.json"
