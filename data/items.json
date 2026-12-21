@@ -1,0 +1,122 @@
+[
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "FDA",
+    "date": "2026-12-15",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+    "source": "FDA",
+    "date": "2026-12-11",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+    "source": "FDA",
+    "date": "2026-11-23",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+    "source": "FDA",
+    "date": "2026-11-23",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+    "source": "FDA",
+    "date": "2026-11-18",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+    "source": "FDA",
+    "date": "2026-11-17",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+    "source": "FDA",
+    "date": "2026-11-09",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-factor-xla-inhibitor-help-prevent-stroke-certain-adults-high-risk",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
+    "source": "FDA",
+    "date": "2026-11-05",
+    "company": "U.S. FDA",
+    "title": "FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-new-treatment-head-and-neck-squamous-cell-carcinoma",
+    "category": "accelerated approval",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+    "source": "FDA",
+    "date": "2026-11-02",
+    "company": "U.S. FDA",
+    "title": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-provides-clarity-support-cell-and-gene-therapy-development-and-quality",
+    "category": "gene therapy",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+    "source": "FDA",
+    "date": "2026-10-30",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-plasmid-dna-based-immunotherapy-adults-recurrent-respiratory-papillomatosis",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women",
+    "source": "FDA",
+    "date": "2026-10-20",
+    "company": "U.S. FDA",
+    "title": "FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-once-weekly-generic-hormone-therapy-patch-women",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  },
+  {
+    "id": "FDA:https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+    "source": "FDA",
+    "date": "2026-10-20",
+    "company": "U.S. FDA",
+    "title": "FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment",
+    "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-its-kind-chronic-hepatitis-b-treatment",
+    "category": "approves",
+    "collected_at": "2026-12-21T01:07:38+00:00"
+  }
+]
